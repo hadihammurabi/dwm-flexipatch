@@ -102,7 +102,7 @@ static const int vertpadbar              = 0;   /* vertical padding for statusba
 static const char buttonbar[]            = "<O>";
 #endif // BAR_STATUSBUTTON_PATCH
 #if BAR_SYSTRAY_PATCH
-static const unsigned int systrayspacing = 2;   /* systray spacing */
+static const unsigned int systrayspacing = 10;   /* systray spacing */
 static const int showsystray             = 1;   /* 0 means no systray */
 #endif // BAR_SYSTRAY_PATCH
 #if BAR_TAGLABELS_PATCH
@@ -177,35 +177,35 @@ static const char dmenufont[]            = "Ubuntu Nerd Font:size=9";
 
 static char c000000[]                    = "#000000"; // placeholder value
 
-static char normfgcolor[]                = "#bebebe";
-static char normbgcolor[]                = "#000000";
-static char normbordercolor[]            = "#282b2c";
-static char normfloatcolor[]             = "#db8fd9";
+static char normfgcolor[]                = "#C0CAF5";
+static char normbgcolor[]                = "#1A1B26";
+static char normbordercolor[]            = "#1A1B26";
+static char normfloatcolor[]             = "#1A1B26";
 
-static char selfgcolor[]                 = "#b2baf6";
-static char selbgcolor[]                 = "#000000";
-static char selbordercolor[]             = "#b2baf6";
-static char selfloatcolor[]              = "#b2baf6";
+static char selfgcolor[]                 = "#1A1B26";
+static char selbgcolor[]                 = "#C0CAF5";
+static char selbordercolor[]             = "#C0CAF5";
+static char selfloatcolor[]              = "#C0CAF5";
 
-static char titlenormfgcolor[]           = "#bebebe";
-static char titlenormbgcolor[]           = "#000000";
-static char titlenormbordercolor[]       = "#b2baf6";
-static char titlenormfloatcolor[]        = "#000000";
+static char titlenormfgcolor[]           = "#1A1B26";
+static char titlenormbgcolor[]           = "#C0CAF5";
+static char titlenormbordercolor[]       = "#C0CAF5";
+static char titlenormfloatcolor[]        = "#C0CAF5";
 
-static char titleselfgcolor[]            = "#000000";
-static char titleselbgcolor[]            = "#b2baf6";
-static char titleselbordercolor[]        = "#b2baf6";
-static char titleselfloatcolor[]         = "#b2baf6";
+static char titleselfgcolor[]            = "#C0CAF5";
+static char titleselbgcolor[]            = "#1A1B26";
+static char titleselbordercolor[]        = "#1A1B26";
+static char titleselfloatcolor[]         = "#1A1B26";
 
-static char tagsnormfgcolor[]            = "#b2baf6";
-static char tagsnormbgcolor[]            = "#000000";
-static char tagsnormbordercolor[]        = "#000000";
-static char tagsnormfloatcolor[]         = "#000000";
+static char tagsnormfgcolor[]            = "#C0CAF5";
+static char tagsnormbgcolor[]            = "#1A1B26";
+static char tagsnormbordercolor[]        = "#1A1B26";
+static char tagsnormfloatcolor[]         = "#1A1B26";
 
-static char tagsselfgcolor[]             = "#000000";
-static char tagsselbgcolor[]             = "#b2baf6";
-static char tagsselbordercolor[]         = "#b2baf6";
-static char tagsselfloatcolor[]          = "#b2baf6";
+static char tagsselfgcolor[]             = "#1A1B26";
+static char tagsselbgcolor[]             = "#C0CAF5";
+static char tagsselbordercolor[]         = "#C0CAF5";
+static char tagsselfloatcolor[]          = "#C0CAF5";
 
 static char hidnormfgcolor[]             = "#005577";
 static char hidselfgcolor[]              = "#227799";
@@ -528,7 +528,7 @@ static const Rule rules[] = {
 	RULE(.wintype = WTYPE "TOOLBAR", .isfloating = 1)
 	RULE(.wintype = WTYPE "SPLASH", .isfloating = 1)
 	RULE(.class = "firefox", .instance="Navigator", .tags = 1)
-	RULE(.class = "Telegram", .tags = 1 << 1)
+	RULE(.class = "org.mozilla.Thunderbird", .instance="Mail", .tags = 1 << 1)
 	RULE(.class = "Joplin", .tags = 1 << 1)
 	RULE(.class = "St", .tags = 1 << 2)
 	RULE(.class = "DBeaver", .tags = 1 << 2)
@@ -660,7 +660,7 @@ static const BarRule barrules[] = {
 };
 
 /* layout(s) */
-static const float mfact     = 0.55; /* factor of master area size [0.05..0.95] */
+static const float mfact     = 0.70; /* factor of master area size [0.05..0.95] */
 static const int nmaster     = 1;    /* number of clients in master area */
 #if FLEXTILE_DELUXE_LAYOUT
 static const int nstack      = 0;    /* number of clients in primary stack area */
@@ -899,7 +899,7 @@ static const char *xkb_layouts[]  = {
 static char dmenumon[2] = "0"; /* component of dmenucmd, manipulated in spawn() */
 #endif // NODMENU_PATCH
 static const char *dmenucmd[] = {
-	"dmenu_run",
+	"dmenu_run_desktop",
 	#if !NODMENU_PATCH
 	"-m", dmenumon,
 	#endif // NODMENU_PATCH
