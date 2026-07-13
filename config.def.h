@@ -39,7 +39,7 @@ static const int smartgaps_fact          = 1;   /* gap factor when there is only
 static const char autostartblocksh[]     = "autostart_blocking.sh";
 static const char autostartsh[]          = "autostart.sh";
 static const char dwmdir[]               = "dwm";
-static const char localshare[]           = ".local/share";
+static const char localshare[]           = "$HOME/.local/share";
 #endif // AUTOSTART_PATCH
 #if BAR_ANYBAR_PATCH
 static const int usealtbar               = 1;        /* 1 means use non-dwm status bar */
@@ -95,8 +95,8 @@ static const int statusmon               = 0;
 static const int statusmon               = 'A';
 #endif // BAR_STATUSALLMONS_PATCH | BAR_STATICSTATUS_PATCH
 #if BAR_STATUSPADDING_PATCH
-static const int horizpadbar             = 2;   /* horizontal padding for statusbar */
-static const int vertpadbar              = 0;   /* vertical padding for statusbar */
+static const int horizpadbar             = 5;   /* horizontal padding for statusbar */
+static const int vertpadbar              = 5;   /* vertical padding for statusbar */
 #endif // BAR_STATUSPADDING_PATCH
 #if BAR_STATUSBUTTON_PATCH
 static const char buttonbar[]            = "<O>";
@@ -183,19 +183,19 @@ static char normbordercolor[]            = "#1A1B26";
 static char normfloatcolor[]             = "#1A1B26";
 
 static char selfgcolor[]                 = "#1A1B26";
-static char selbgcolor[]                 = "#C0CAF5";
-static char selbordercolor[]             = "#C0CAF5";
-static char selfloatcolor[]              = "#C0CAF5";
+static char selbgcolor[]                 = "#BB9AF7";
+static char selbordercolor[]             = "#BB9AF7";
+static char selfloatcolor[]              = "#BB9AF7";
 
-static char titlenormfgcolor[]           = "#1A1B26";
-static char titlenormbgcolor[]           = "#C0CAF5";
-static char titlenormbordercolor[]       = "#C0CAF5";
-static char titlenormfloatcolor[]        = "#C0CAF5";
+static char titlenormfgcolor[]           = "#C0CAF5";
+static char titlenormbgcolor[]           = "#1A1B26";
+static char titlenormbordercolor[]       = "#1A1B26";
+static char titlenormfloatcolor[]        = "#1A1B26";
 
-static char titleselfgcolor[]            = "#C0CAF5";
-static char titleselbgcolor[]            = "#1A1B26";
-static char titleselbordercolor[]        = "#1A1B26";
-static char titleselfloatcolor[]         = "#1A1B26";
+static char titleselfgcolor[]            = "#1A1B26";
+static char titleselbgcolor[]            = "#BB9AF7";
+static char titleselbordercolor[]        = "#BB9AF7";
+static char titleselfloatcolor[]         = "#BB9AF7";
 
 static char tagsnormfgcolor[]            = "#C0CAF5";
 static char tagsnormbgcolor[]            = "#1A1B26";
@@ -203,9 +203,9 @@ static char tagsnormbordercolor[]        = "#1A1B26";
 static char tagsnormfloatcolor[]         = "#1A1B26";
 
 static char tagsselfgcolor[]             = "#1A1B26";
-static char tagsselbgcolor[]             = "#C0CAF5";
-static char tagsselbordercolor[]         = "#C0CAF5";
-static char tagsselfloatcolor[]          = "#C0CAF5";
+static char tagsselbgcolor[]             = "#BB9AF7";
+static char tagsselbordercolor[]         = "#BB9AF7";
+static char tagsselfloatcolor[]          = "#BB9AF7";
 
 static char hidnormfgcolor[]             = "#005577";
 static char hidselfgcolor[]              = "#227799";
