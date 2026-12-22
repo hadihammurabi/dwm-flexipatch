@@ -21,6 +21,16 @@
  */
 #define BAR_AWESOMEBAR_PATCH 1
 
+/* This patch has a background thread write the time to a text buffer.
+ * This is an alternative to having an external script write to status text.
+ * Requires pthreads and atomic, checks the time every frequency seconds.
+ * For format of time string see man 3 strftime.
+ *
+ * Adds a ClkClockText click action that can be bound in the buttons array for
+ * custom click behaviour.
+ */
+#define BAR_CLOCK_PATCH 0
+
 /* This patch depends on statuscmd patch and adds integration with a (patched)
  * dwmblocks instance to give a clickable status bar. One must not necessarily
  * have to use dwmblocks for this feature, any status updater that has support
@@ -52,6 +62,16 @@
  * https://dwm.suckless.org/patches/statuscmd/
  */
 #define BAR_DWMBLOCKS_SIGUSR1_PATCH 0
+
+/* Text DWM logo in the bar.
+ * The text logo is scaled and drawn using drw_rect.
+ *
+ * Adds a ClkLogo click action that can be bound in the buttons array for
+ * custom click behaviour.
+ *
+ * https://dwm.suckless.org/patches/bardwmlogo/
+ */
+#define BAR_DWMLOGO_PATCH 0
 
 /* This patch shows the titles of all visible windows in the status bar
  * (as opposed to showing only the selected one).
