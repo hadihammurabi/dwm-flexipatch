@@ -72,7 +72,10 @@ fibonacci(Monitor *m, int s)
 			}
 			if (i == 0)	{
 				if (n != 1) {
-					nw = (m->ww - iv - 2*ov) - (m->ww - iv - 2*ov) * (1 - m->mfact);
+					if (s)
+						nw = (m->ww - iv - 2*ov) / 2;
+					else
+						nw = (m->ww - iv - 2*ov) - (m->ww - iv - 2*ov) * (1 - m->mfact);
 					wrest = 0;
 				}
 				ny = m->wy + oh;
@@ -158,7 +161,10 @@ fibonacci(Monitor *m, int s)
 			}
 			if (i == 0)	{
 				if (n != 1) {
-					nw = m->ww - m->ww * (1 - m->mfact);
+					if (s)
+						nw = m->ww / 2;
+					else
+						nw = m->ww - m->ww * (1 - m->mfact);
 					wrest = 0;
 				}
 				ny = m->wy;
