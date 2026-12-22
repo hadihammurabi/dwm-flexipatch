@@ -529,7 +529,7 @@ static const Rule rules[] = {
 	RULE(.wintype = WTYPE "SPLASH", .isfloating = 1)
 	RULE(.class = "firefox", .instance="Navigator", .tags = 1)
 	RULE(.class = "org.mozilla.Thunderbird", .instance="Mail", .tags = 1 << 1)
-	RULE(.class = "Joplin", .tags = 1 << 1)
+	RULE(.class = "obsidian", .tags = 1 << 1)
 	RULE(.class = "St", .tags = 1 << 2)
 	RULE(.class = "DBeaver", .tags = 1 << 2)
 	RULE(.class = "satty", .isfloating = 1)
@@ -899,7 +899,7 @@ static const char *xkb_layouts[]  = {
 static char dmenumon[2] = "0"; /* component of dmenucmd, manipulated in spawn() */
 #endif // NODMENU_PATCH
 static const char *dmenucmd[] = {
-	"dmenu_run_desktop",
+	"/usr/local/bin/dmenu_run_desktop",
 	#if !NODMENU_PATCH
 	"-m", dmenumon,
 	#endif // NODMENU_PATCH
@@ -914,7 +914,7 @@ static const char *dmenucmd[] = {
 	NULL
 };
 static const char *termcmd[]  = { "st", NULL };
-static const char *screenshot_cmd[] = { "sh", "-c", "scrot -e 'satty -f $f --fullscreen' -F /tmp/scrot.png && rm /tmp/scrot.png", NULL };
+static const char *screenshot_cmd[] = { "flameshot", "gui", NULL };
 
 #if BAR_STATUSCMD_PATCH
 #if BAR_DWMBLOCKS_PATCH
